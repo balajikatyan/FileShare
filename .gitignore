@@ -1,0 +1,31 @@
+# IntelliJ
+.idea/
+**/.idea/
+*.iml
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# React
+**/node_modules/
+**/build/
+**/dist/
+npm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets
+*.pem
+*.key
+application-local.properties
+application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
